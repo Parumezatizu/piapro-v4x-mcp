@@ -1,0 +1,59 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Runtime data, job history, generated songs, backups & real-hardware baseline exports
+data/
+deliverables/
+examples/output-*.vsqx
+examples/*.wav
+examples/*.mid
+
+# Audio, DAW project, MIDI output & VOCALOID voicebank binary formats
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.mid
+*.ppsf
+*.cpr
+*.bak
+*.ddb
+*.ddi
+*.vvd
+
+# Compiled Windows binaries, symbols & build/staging artifacts
+*.exe
+*.dll
+*.pdb
+*.obj
+*.exe.sha256
+*.stage_*
+*.tmp
+
+# Live hardware execution logs & telemetry dumps
+*.log
+*-mon.json
+*worker-result*.json
+*event-monitor*.json
+
+# Environment variables, licenses, serials & personal/authentication secrets
+.env
+.env.*
+!.env.example
+*secret*
+*credential*
+*serial*
+*activation*
+*license_key*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# VST3 compiled binaries, presets & .NET build outputs
+*.vst3
+*.vstpreset
+*.src_sha256
+vst-inst-cli/bin/
+vst-inst-cli/obj/

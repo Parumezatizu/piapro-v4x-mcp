@@ -1,0 +1,12 @@
+{
+  "bpm": 120,
+  "notes": [
+    {"start": 0,    "duration": 480, "pitch": 60, "lyric": "み"},
+    {"start": 480,  "duration": 480, "pitch": 62, "lyric": "く"},
+    {"start": 960,  "duration": 480, "pitch": 64, "lyric": "と"},
+    {"start": 1440, "duration": 480, "pitch": 67, "lyric": "お"},
+    {"start": 1920, "duration": 480, "pitch": 69, "lyric": "ど"},
+    {"start": 2400, "duration": 480, "pitch": 67, "lyric": "ろ"},
+    {"start": 2880, "duration": 960, "pitch": 65, "lyric": "う"}
+  ]
+}

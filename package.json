@@ -1,0 +1,26 @@
+{
+  "name": "piapro-v4x-mcp",
+  "version": "0.1.0",
+  "description": "Minimal local stdio MCP server to generate VOCALOID4 VSQX scores and render Hatsune Miku V4X vocals via Piapro Studio (VST2i) on Windows over SSH",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "bin": {
+    "piapro-v4x-mcp": "dist/src/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/src/index.js",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "test:live": "npm run build && node scripts/verify-live.mjs",
+    "inspect-vsqx": "node dist/src/cli-inspect.js",
+    "sync-baseline": "npm run build && node scripts/sync-baseline.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
