@@ -2,6 +2,7 @@
   "name": "piapro-v4x-mcp",
   "version": "0.1.0",
   "description": "Minimal local stdio MCP server to generate VOCALOID4 VSQX scores and render Hatsune Miku V4X vocals via Piapro Studio (VST2i) on Windows over SSH",
+  "license": "MIT",
   "type": "module",
   "main": "dist/src/index.js",
   "bin": {

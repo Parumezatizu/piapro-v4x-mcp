@@ -48,4 +48,4 @@ npm test
 
 ## 配布範囲
 
-歌声ライブラリ、商用プラグイン、認証情報、制作に使った録音・歌詞は同梱していません。E.V.E.C. 指定は VSQX の標準パラメータによる近似です。第三者コードの権利表記は [VST3 C API](vst-test-plugins/third_party/vst3_c_api/LICENSE.txt) と [mda JX10](vst-test-plugins/mda_jx10_vst3.cpp) を参照してください。本プロジェクト独自部分の再配布ライセンスは設定していません。
+歌声ライブラリ、商用プラグイン、認証情報、制作に使った録音・歌詞は同梱していません。E.V.E.C. 指定は VSQX の標準パラメータによる近似です。第三者コードの権利表記は [VST3 C API](vst-test-plugins/third_party/vst3_c_api/LICENSE.txt) と [mda JX10](vst-test-plugins/mda_jx10_vst3.cpp) を参照してください。本プロジェクトの独自コードは MIT License（[LICENSE](LICENSE)）で公開しています。同梱テスト用コードの権利表記および各社商標に関する免責事項は [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) を参照してください。
